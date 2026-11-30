@@ -159,13 +159,6 @@
             logoFile: "logo-spiralize.svg"
           },
           {
-            name: "Communize",
-            tagline: "Tillhörighet",
-            description: "Bygga gemenskap och skapa allmänningar—från inre integration till planetärt förvaltarskap.",
-            url: "https://communize.org",
-            logoFile: "logo-communize.svg"
-          },
-          {
             name: "Global Governance Frameworks",
             tagline: "Systematisering",
             description: "Designa styrningsramverk för planetär samordning och kollektiv handling på globala utmaningar.",
@@ -213,6 +206,16 @@
     ? 'Learn about Spiritualized, a refuge for hearts that need space to heal. Part of an ecosystem with Nondualize, Spiralize, Communize, and Global Governance Frameworks.'
     : 'Lär dig om Spiritualized, en fristad för hjärtan som behöver utrymme att hela.';
 </script>
+
+<!-- 
+          {
+            name: "Communize",
+            tagline: "Tillhörighet",
+            description: "Bygga gemenskap och skapa allmänningar—från inre integration till planetärt förvaltarskap.",
+            url: "https://communize.org",
+            logoFile: "logo-communize.svg"
+          },
+-->
 
 <SEO 
   title={seoTitle}
